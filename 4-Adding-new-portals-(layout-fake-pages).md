@@ -58,7 +58,7 @@ This function will copy all files to a temporary directory during script executi
 
 ### Launch the script and test it
 <img src="https://i.imgsafe.org/dcd1232fe9.png"> 
-<img src="https://i.imgsafe.org/dcd2930e8f.png"> 
+<img width="300px" height="600px" src="https://i.imgsafe.org/dcd2930e8f.png"> 
 <img src="https://i.imgsafe.org/dcd48d99fc.png"> 
 
 
