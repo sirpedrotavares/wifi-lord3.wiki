@@ -5,7 +5,7 @@
 
 To create a new portal you have to perform the following steps:
 
-** Access the pages directory at the root of the script
+* Access the pages directory at the root of the script
 <img width="600px" height="400px" src="https://i.imgsafe.org/dc924469e5.png"> 
 
 ** Create a directory with the name of the new portal
