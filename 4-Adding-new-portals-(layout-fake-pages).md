@@ -15,7 +15,7 @@ To create a new portal you have to perform the following steps:
 
 * Copy the "login.php" file from other templates and And customize it
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/dc98505e9c.png"> 
+<img width="800px" height="500px" src="https://i.imgsafe.org/dc98505e9c.png"> 
 
 * Create a index.html file with the content presented below.
 
