@@ -47,4 +47,11 @@ This function will copy all files to a temporary directory during script executi
 
 <img src="https://i.imgsafe.org/dcbc83a835.png"> 
 
+* In function **menu_webinterfaces** makes the following changes:
+
+1. Put the option for the new template in the menu.
+2. Define the new option in **case** option, e.g.: 3) **new_template;break;;**
+
+<img src="https://i.imgsafe.org/dccb74cdbf.png"> 
+
 
