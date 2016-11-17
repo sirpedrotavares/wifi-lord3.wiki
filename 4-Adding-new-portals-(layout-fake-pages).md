@@ -16,14 +16,14 @@ To create a new portal you have to perform the following steps:
 
 ** Create a index.html file with the content presented below.
 
-<html><body>
-(...)
-<form method="POST" action="login.php">
-<input type="text" name="username">
-<input type="password" name="password">
-<input type="submit">
-</form>
-(...)
-</body></html>
+`<html><body>`
+`(...)`
+`<form method="POST" action="login.php">`
+   `<input type="text" name="username">`
+   `<input type="password" name="password">`
+   `<input type="submit">`
+`</form>`
+`(...)`
+`</body></html>`
 
 ***
