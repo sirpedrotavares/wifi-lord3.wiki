@@ -11,3 +11,4 @@ Welcome to the wifi-lord3 wiki!
 
 * [MEO and NOS online account validator](https://github.com/sirpedrotavares/wifi-lord3/wiki/3-MEO-and-NOS-online-account-validator)
 
+* [Adding new portals (layout fake pages)](https://github.com/sirpedrotavares/wifi-lord3/wiki/4-Adding-new-portals-(layout-fake-pages))
