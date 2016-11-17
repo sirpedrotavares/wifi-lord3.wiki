@@ -5,19 +5,19 @@
 
 To create a new portal you have to perform the following steps:
 
-* Access the **pages** directory at the root of the script
+* Access the **pages** directory at script location.
 
 <img width="600px" height="400px" src="https://i.imgsafe.org/dc924469e5.png"> 
 
-* Create a directory with the name of the new portal
+* Create a directory with the name of the new portal (**new_template**, in this case).
 
 <img width="600px" height="400px" src="https://i.imgsafe.org/dc95f35da0.png"> 
 
-* Copy the "login.php" file from other templates and And customize it
+* Copy the **login.php** file from other templates and and customize it.
 
 <img src="https://i.imgsafe.org/dc98505e9c.png"> 
 
-* Create a index.html file with the content presented below.
+* Create a **index.html** file with the content presented below.
 
 `<html><body>`
 
@@ -41,9 +41,9 @@ To create a new portal you have to perform the following steps:
 
 ### Script changes (wifi-lord.sh)
 
-* Along with the other portals, create your new portal.
+* As in the other portals, create your new portal.
 
-This function will copy all files to a temporary directory during script execution.
+This function will copy all the files to a temporary directory during script execution.
 
 <img src="https://i.imgsafe.org/dcbc83a835.png"> 
 
