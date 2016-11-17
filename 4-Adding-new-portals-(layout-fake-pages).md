@@ -15,7 +15,7 @@ To create a new portal you have to perform the following steps:
 
 * Copy the "login.php" file from other templates and And customize it
 
-<img width="900px" height="300px" src="https://i.imgsafe.org/dc98505e9c.png"> 
+<img src="https://i.imgsafe.org/dc98505e9c.png"> 
 
 * Create a index.html file with the content presented below.
 
@@ -38,3 +38,13 @@ To create a new portal you have to perform the following steps:
 `</body></html>`
 
 ***
+
+### Script changes (wifi-lord.sh)
+
+* Along with the other portals, create your new portal.
+
+This function will copy all files to a temporary directory during script execution.
+
+<img src="https://i.imgsafe.org/dcbc83a835.png"> 
+
+
