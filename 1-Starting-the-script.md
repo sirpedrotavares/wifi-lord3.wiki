@@ -6,7 +6,7 @@
 
 To begin, you must downloading the script from github or uses the github command presented below.
 
-    git clone https://github.com/retinadark/wifi-lord3.git
+    git clone https://github.com/sirpedrotavares/wifi-lord3.git
 
 <img width="600px" height="400px" src="https://i.imgsafe.org/65c2ed5dcb.png">  
 
