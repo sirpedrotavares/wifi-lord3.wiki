@@ -54,6 +54,7 @@ This function will copy all the files to a temporary directory during script exe
    3) **new_template;break;;**
 
 <img src="https://i.imgur.com/WZ3W0wS.png"> 
+
 ***
 
 ### Launch the script and test it
