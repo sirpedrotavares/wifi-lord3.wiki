@@ -7,6 +7,7 @@
 After script starting the initial menu is presented. Then, we will go to option 1.
 
 <img width="540px" height="400px" src="https://i.imgur.com/qrzrkWo.png">
+
 ***
 
 ###Rogue Access Point Menu
@@ -14,6 +15,7 @@ After script starting the initial menu is presented. Then, we will go to option 
 Here, we choose the option 1.
 
 <img width="540px" height="400px" src="https://i.imgur.com/mgfSsh9.png">
+
 ***
 
 ### Selection of a wifi-card
@@ -21,6 +23,7 @@ Here, we choose the option 1.
 This window shows all the wifi-cards. We will choose the 2 wifi-card.
 
 <img width="540px" height="400px" src="https://i.imgur.com/6uliVck.png">
+
 ***
 
 ### Choose a captive portal
@@ -28,6 +31,7 @@ This window shows all the wifi-cards. We will choose the 2 wifi-card.
 This window shows all the available captive portals. We will choose the MEO-WiFi captive portal.
 
 <img width="540px" height="400px" src="https://i.imgur.com/sLU7s2h.png">
+
 ***
 
 ### Identify the AP 
@@ -35,6 +39,7 @@ This window shows all the available captive portals. We will choose the MEO-WiFi
 Next, type the name of the rouge access point (SSID).
 
 <img width="540px" height="400px" src="https://i.imgur.com/Yvn4Qfu.png">
+
 ***
 
 ### Select a channel 
@@ -42,6 +47,7 @@ Next, type the name of the rouge access point (SSID).
 On this screen select the desired channel where AP works.
 
 <img width="540px" height="400px" src="https://i.imgur.com/tcGNPPK.png">
+
 ***
 
 ### Select an attack method
@@ -49,6 +55,7 @@ On this screen select the desired channel where AP works.
 Here, you choose an attack method. I am going to choose the hostapd (first one) attack.
 
 <img width="540px" height="400px" src="https://i.imgur.com/N6lBr92.png">
+
 ***
 
 ### Launch attack
