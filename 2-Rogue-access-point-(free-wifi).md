@@ -61,8 +61,12 @@ Here, the AP is lanched and some windows with information about AP, DHCP, FAKEDN
 
 The victim verifies that there is a free-wifi hotspot and connects it. Next, a captive portal is launched.
 
+<img src="https://i.imgur.com/t3Zvhal.png">
+
+<img src="https://i.imgur.com/lGL2Lti.png">
+
 <img src="https://i.imgur.com/sMEYREH.png">
-***
+
 
 ### Back to Start Menu or Exit
 
