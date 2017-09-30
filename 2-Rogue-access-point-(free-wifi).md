@@ -63,7 +63,7 @@ The victim verifies that there is a free-wifi hotspot and connects it. Next, a c
 
 <img width="300" height="550" src="https://i.imgur.com/t3Zvhal.png">
 
-<img src="https://i.imgur.com/lGL2Lti.png">
+<img width="300" height="550" src="https://i.imgur.com/lGL2Lti.png">
 
 <img src="https://i.imgur.com/sMEYREH.png">
 
