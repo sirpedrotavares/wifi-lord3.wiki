@@ -8,7 +8,7 @@ To begin, you must downloading the script from github or uses the github command
 
     git clone https://github.com/sirpedrotavares/wifi-lord3.git
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/65c2ed5dcb.png">  
+<img width="600px" height="400px" src="https://i.imgur.com/ngp7VRb.jpg">  
 
 ***
 
@@ -24,9 +24,9 @@ You need to create the _config_ file inside the script root location. This file 
 
     echo user=`whoami` > config
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/65dd17ed53.png">
+<img width="600px" height="400px" src="https://i.imgur.com/FrMYfe8.png">
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/65eb8db24f.png">
+<img width="600px" height="400px" src="https://i.imgur.com/kXIsMpc.png">
 
 ***
 
@@ -35,14 +35,14 @@ You need to create the _config_ file inside the script root location. This file 
 
 Then, after running the script ruby gems are installed. At the end of the installation you must restarting the script.
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/660208dcd4.png">
+<img width="600px" height="400px" src="https://i.imgur.com/OOgl8X6.png">
 ***
 
 ###Initial banner
 
 After to restart the script the inicial banner is presented on screen.
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/660fe50342.png">
+<img width="600px" height="400px" src="https://i.imgur.com/l88S9ys.png">
 ***
 
 ###Script dependencies
@@ -50,13 +50,13 @@ After to restart the script the inicial banner is presented on screen.
 The script dependencies are presented here. You need to install them on your machine.
 Note that you must to use google chrome (chromium) as web-browser or the specified firefox version (45.3.0).
 
-<img width="600px" height="490px" src="https://i.imgsafe.org/6623cc5ccd.png">
+<img width="600px" height="490px" src="https://i.imgur.com/wAggh3B.png">
 ***
 
 ###wifi-lord3 banner
 Next, after all the dependencies resolved the wifi-lord3 banner is presented.
 
-<img width="600px" height="490px" src="https://i.imgsafe.org/662a8484a3.png">
+<img width="600px" height="490px" src="https://i.imgur.com/31OqoAU.png">
 ***
 
 ### Structure of script
@@ -73,4 +73,4 @@ The root is composed by the following structure:
 * wifi-lord3.sh   [script]
 * workdir         [your workdir]  
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/66416ba61d.png">
+<img width="600px" height="400px" src="https://i.imgur.com/l8etkw2.png">
