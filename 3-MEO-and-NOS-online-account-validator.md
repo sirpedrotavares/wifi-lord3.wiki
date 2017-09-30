@@ -6,6 +6,7 @@
 After capturing credentials from a MEO-WiFi or NOS-WiFi you can testing the passwords online. Then, we will go to option 2.
 
 <img width="540px" height="400px" src="https://i.imgur.com/cf6U7JO.png">
+
 ***
 
 ### Choose the captive portal where the passwords were gathered
@@ -13,6 +14,7 @@ After capturing credentials from a MEO-WiFi or NOS-WiFi you can testing the pass
 I'm selecting option 1 (MEO-WiFi).
 
 <img width="540px" height="400px" src="https://i.imgur.com/a6adlKP.png">
+
 ***
 
 ### Choose a password file
@@ -20,6 +22,7 @@ I'm selecting option 1 (MEO-WiFi).
 Then, select the file you want to validate. It is identified by the date of capture and the name of the fake AP.
 
 <img width="540px" height="400px" src="https://i.imgur.com/g1cj9HG.png">
+
 ***
 
 ### Online validation
