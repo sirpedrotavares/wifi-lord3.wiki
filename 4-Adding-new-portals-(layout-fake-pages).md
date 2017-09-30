@@ -7,15 +7,15 @@ To create a new portal you have to perform the following steps:
 
 * Access the **pages** directory at script location.
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/dc924469e5.png"> 
+<img width="600px" height="400px" src="https://i.imgur.com/o6a4aBc.png"> 
 
 * Create a directory with the name of the new portal (**new_template**, in this case).
 
-<img width="600px" height="400px" src="https://i.imgsafe.org/dc95f35da0.png"> 
+<img width="600px" height="400px" src="https://i.imgur.com/f0vGZUb.png"> 
 
-* Copy the **login.php** file from other templates and and customize it.
+* Copy the **login.php** file from other templates and customize it.
 
-<img src="https://i.imgsafe.org/dc98505e9c.png"> 
+<img src="https://i.imgur.com/L04KLHG.png"> 
 
 * Create a **index.html** file with the content presented below.
 
@@ -45,7 +45,7 @@ To create a new portal you have to perform the following steps:
 
 This function will copy all the files to a temporary directory during script execution.
 
-<img src="https://i.imgsafe.org/dcbc83a835.png"> 
+<img src="https://i.imgur.com/FNShCD6.png"> 
 
 * In function **menu_webinterfaces** makes the following changes:
 
@@ -53,13 +53,13 @@ This function will copy all the files to a temporary directory during script exe
 2. Define the new option in **case** option, e.g.:
    3) **new_template;break;;**
 
-<img src="https://i.imgsafe.org/dccb74cdbf.png"> 
+<img src="https://i.imgur.com/WZ3W0wS.png"> 
 ***
 
 ### Launch the script and test it
-<img src="https://i.imgsafe.org/dcd1232fe9.png"> 
-<img width="300px" height="600px" src="https://i.imgsafe.org/dcd2930e8f.png"> 
-<img src="https://i.imgsafe.org/dcd48d99fc.png"> 
+<img src="[img]https://i.imgur.com/5ZQ9n4T.png[/img]"> 
+<img width="300px" height="600px" src="https://i.imgur.com/wG6AdIt.png"> 
+<img src="https://i.imgur.com/Vu3tin4.png"> 
 
 
 
