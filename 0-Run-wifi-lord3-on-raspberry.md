@@ -2,4 +2,4 @@ One of the good news is that you can run wifi-lord3 on your raspberry. For this 
 
 Install a debian or kali linux in your rasp and enjoy it!
 
-https://i.imgur.com/PGx429j.jpg
+<img src="https://i.imgur.com/PGx429j.jpg">
